@@ -1,15 +1,14 @@
 import express, { Request, Response } from "express";
+import { getMovies } from "./controllers/movies-controller";
 
 function createApp() {
     const app = express();
 
     app.use(express.json());
 
-app.get("/", (req:Request, res:Response) => {
-    res.status(200).json({ movie: "The Hunger Games"});
-});
+    app.get("/", getMovies);
 
-return app;
+    return app;
 }   
 
 export default createApp;
