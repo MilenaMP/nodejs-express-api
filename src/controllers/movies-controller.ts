@@ -1,8 +1,10 @@
 import {Request, Response} from "express"; 
 import { getMoviesService } from "../services/movies-service";
+import {OK} from "../utils/https-helper";
 
 export const getMovies = async (req: Request, res: Response) => {
     const data = await getMoviesService();
-    res.status(200).json(data);
+    const response = await OK(data);
+    res.status(response.statusCode).json(response.body);
 };
 
