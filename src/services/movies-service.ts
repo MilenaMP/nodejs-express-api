@@ -1,7 +1,8 @@
 import { OK, noContent} from "../utils/https-helper";
+import * as MovieRepository from "../repositories/movies-repository";
 
 export const getMoviesService = async () => {
-    const data = {movie: "The Hunger Games"};
+    const data = await MovieRepository.findAllMovies();
     let response = null;
 
     if(data) {
