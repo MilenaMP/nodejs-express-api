@@ -1,12 +1,12 @@
 import express, { Request, Response } from "express";
+import routes from "./routes";
 import { getMovies } from "./controllers/movies-controller";
 
 function createApp() {
     const app = express();
 
     app.use(express.json());
-
-    app.get("/", getMovies);
+    app.use("/api", routes);
 
     return app;
 }   
