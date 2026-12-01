@@ -1,7 +1,4 @@
-interface MovieModel {
-    id:number
-    name:string
-}
+import { MovieModel } from "../models/movie-model";
 
 const database: MovieModel[] = [
     {id: 1, name: "Jogos Vorazes (2012)"},
