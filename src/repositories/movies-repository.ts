@@ -95,6 +95,6 @@ export const findAllMovies = async (): Promise<MovieModel[]> => {
 }
 
 export const findMovieById = async (id:number):Promise<MovieModel | undefined> =>{
-    return database.find(movie => movie.id === id); 
+    return database.find((movie) => movie.id === id); 
 }
 
