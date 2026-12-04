@@ -23,3 +23,10 @@ export const postMovie = async (req: Request, res: Response) => {
     res.status(httpResponse.statusCode).json(httpResponse.body);
     } 
 }    
+
+export const deleteMovie = async (req: Request, res: Response) => {
+    const id = parseInt(req.params.id);
+    const httpResponse = await service.deleteMovieService(id);
+
+    res.status(httpResponse.statusCode).json(httpResponse.body);
+}

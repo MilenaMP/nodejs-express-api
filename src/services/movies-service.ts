@@ -42,3 +42,11 @@ export const createMovieService = async(movie:MovieModel) => {
 
     return response;
 }
+
+export const deleteMovieService = async(id:number) => {
+    let response = null;
+    await MovieRepository.deleteOneMovie(id);
+    response = await HttpResponse.ok({ message: "Movie deleted successfully" });
+
+    return response;
+}

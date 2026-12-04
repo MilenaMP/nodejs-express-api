@@ -101,3 +101,11 @@ export const findMovieById = async (id:number):Promise<MovieModel | undefined> =
 export const insertMovie = async (movie: MovieModel) => {
     database.push(movie);
 };
+
+export const deleteOneMovie = async (id:number) => {
+    const index = database.findIndex(p => p.id === id);
+
+    if (index !== -1) {
+        database.splice(index, 1);
+    }
+}

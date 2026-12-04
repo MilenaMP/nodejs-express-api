@@ -8,4 +8,6 @@ router.get("/movies/:id", MovieController.getMovieById);
 
 router.post("/movies", MovieController.postMovie);
 
+router.delete("/movies/:id", MovieController.deleteMovie);
+
 export default router; 
