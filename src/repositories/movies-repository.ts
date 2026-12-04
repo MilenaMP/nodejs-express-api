@@ -1,3 +1,4 @@
+import { DetailsModel } from "../models/details-model";
 import { MovieModel } from "../models/movie-model";
 
 const database: MovieModel[] = [
@@ -108,4 +109,13 @@ export const deleteOneMovie = async (id:number) => {
     if (index !== -1) {
         database.splice(index, 1);
     }
+}
+
+export const findAndModifyMovie = async (id:number, details:DetailsModel):Promise<MovieModel> => {
+      const movieIndex = database.findIndex(movie => movie.id === id);
+
+    if (movieIndex !== -1) {
+        database[movieIndex].details = details;
+    }
+    return database[movieIndex];
 }

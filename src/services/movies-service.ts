@@ -2,6 +2,7 @@ import { ok, noContent, created, badRequest} from "../utils/https-helper";
 import * as MovieRepository from "../repositories/movies-repository";
 import * as HttpResponse from "../utils/https-helper";
 import { MovieModel } from "../models/movie-model";
+import { DetailsModel } from "../models/details-model";
 
 
 export const getMoviesService = async () => {
@@ -50,3 +51,16 @@ export const deleteMovieService = async(id:number) => {
 
     return response;
 }
+
+export const updateMovieService = async (id:number, details: DetailsModel) => {
+  const data = await MovieRepository.findAndModifyMovie(id, details);
+  let response = null;
+
+  if (Object.keys(data).length === 0) {
+    response = await HttpResponse.badRequest();
+  } else { 
+    response = await HttpResponse.ok(data);
+  }  
+  
+  return response;
+} 

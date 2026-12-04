@@ -10,4 +10,6 @@ router.post("/movies", MovieController.postMovie);
 
 router.delete("/movies/:id", MovieController.deleteMovie);
 
+router.patch("/movies/:id", MovieController.updateMovie);
+
 export default router; 
