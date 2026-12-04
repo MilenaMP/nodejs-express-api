@@ -92,9 +92,12 @@ const database: MovieModel[] = [
 
 export const findAllMovies = async (): Promise<MovieModel[]> => {
     return database;
-}
+};
 
 export const findMovieById = async (id:number):Promise<MovieModel | undefined> =>{
     return database.find((movie) => movie.id === id); 
-}
+};
 
+export const insertMovie = async (movie: MovieModel) => {
+    database.push(movie);
+};

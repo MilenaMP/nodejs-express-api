@@ -1,6 +1,7 @@
-import { ok, noContent} from "../utils/https-helper";
+import { ok, noContent, created, badRequest} from "../utils/https-helper";
 import * as MovieRepository from "../repositories/movies-repository";
 import * as HttpResponse from "../utils/https-helper";
+import { MovieModel } from "../models/movie-model";
 
 
 export const getMoviesService = async () => {
@@ -28,3 +29,16 @@ export const getMovieByIdService = async(id:number) => {
 
     return response;
 };
+
+export const createMovieService = async(movie:MovieModel) => {
+    let response = null;
+
+    if (Object.keys(movie).length !== 0) {
+        await MovieRepository.insertMovie(movie);
+        response = HttpResponse.created();
+    } else {
+        response = await HttpResponse.badRequest();
+    }
+
+    return response;
+}

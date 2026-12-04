@@ -6,4 +6,6 @@ const router = Router();
 router.get("/movies", MovieController.getMovies);
 router.get("/movies/:id", MovieController.getMovieById);
 
+router.post("/movies", MovieController.postMovie);
+
 export default router; 
