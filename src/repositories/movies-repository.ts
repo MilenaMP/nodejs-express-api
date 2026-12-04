@@ -104,10 +104,13 @@ export const insertMovie = async (movie: MovieModel) => {
 };
 
 export const deleteOneMovie = async (id:number) => {
-    const index = database.findIndex(p => p.id === id);
+    const index = database.findIndex((movie) => movie.id === id);
 
     if (index !== -1) {
         database.splice(index, 1);
+        return true;
+    } else {
+        return false;
     }
 }
 

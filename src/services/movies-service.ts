@@ -46,8 +46,13 @@ export const createMovieService = async(movie:MovieModel) => {
 
 export const deleteMovieService = async(id:number) => {
     let response = null;
-    await MovieRepository.deleteOneMovie(id);
-    response = await HttpResponse.ok({ message: "Movie deleted successfully" });
+    const isDeleted = await MovieRepository.deleteOneMovie(id); 
+
+    if(isDeleted) {
+        response = await HttpResponse.ok({ message: "Movie deleted successfully" });
+    } else {
+        response = await HttpResponse.badRequest();
+    }
 
     return response;
 }
