@@ -1,12 +1,11 @@
 import {GenreModel} from "../models/genre-model";
-
-const database = [{
-    id: 1, 
-    name: "Ação"
-}];
+import fs from "fs/promises";
 
 export const findAllGenres = async (): Promise<GenreModel[]> => {
-    return database;
+    const data = await fs.readFile("./src/data/genres.json", "utf-8");
+    const genres: GenreModel[] = JSON.parse(data);
+
+    return genres;
 };
 
 
