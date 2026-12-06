@@ -1,0 +1,646 @@
+[
+    {
+        "id": 1,
+        "name": "Jogos Vorazes",
+        "franchise": "Jogos Vorazes",
+        "director": "Gary Ross",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2012,
+        "duration": 142,
+        "details": {
+            "synopsis": "Em uma sociedade distópica, Katniss Everdeen se voluntaria para participar de uma competição mortal televisionada.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Jogos Vorazes: Em Chamas",
+        "franchise": "Jogos Vorazes",
+        "director": "Francis Lawrence",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2013,
+        "duration": 146,
+        "details": {
+            "synopsis": "Após vencer os Jogos, Katniss e Peeta são forçados a retornar à arena em uma edição especial da competição.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Jogos Vorazes: A Esperança - Parte 1",
+        "franchise": "Jogos Vorazes",
+        "director": "Francis Lawrence",
+        "genre": "Ação / Ficção científica / Drama",
+        "releaseYear": 2014,
+        "duration": 123,
+        "details": {
+            "synopsis": "Katniss se torna o símbolo da resistência contra a Capital enquanto a rebelião ganha força.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Jogos Vorazes: A Esperança - O Final",
+        "franchise": "Jogos Vorazes",
+        "director": "Francis Lawrence",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2015,
+        "duration": 137,
+        "details": {
+            "synopsis": "Katniss e seus aliados partem para derrubar Snow e encerrar o regime da Capital.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Jogos Vorazes: A Cantiga dos Pássaros e das Serpentes",
+        "franchise": "Jogos Vorazes",
+        "director": "Francis Lawrence",
+        "genre": "Ação / Ficção científica / Drama",
+        "releaseYear": 2023,
+        "duration": 157,
+        "details": {
+            "synopsis": "Anos antes da história de Katniss, o jovem Coriolanus Snow orienta uma tributo durante os décimos Jogos Vorazes.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Jogos Vorazes: Amanhecer na Colheita",
+        "franchise": "Jogos Vorazes",
+        "director": "Francis Lawrence",
+        "genre": "Ação / Ficção científica / Drama",
+        "releaseYear": 2026,
+        "duration": 0,
+        "details": {
+            "synopsis": "História ambientada durante o Segundo Massacre Quaternário, acompanhando a juventude de Haymitch Abernathy.",
+            "classification": "A confirmar",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 7,
+        "name": "Divergente",
+        "franchise": "Divergente",
+        "director": "Neil Burger",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2014,
+        "duration": 139,
+        "details": {
+            "synopsis": "Em uma sociedade dividida por facções, Tris descobre ser uma divergente e passa a desafiar o sistema.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 8,
+        "name": "A Série Divergente: Insurgente",
+        "franchise": "Divergente",
+        "director": "Robert Schwentke",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2015,
+        "duration": 119,
+        "details": {
+            "synopsis": "Tris e Quatro procuram respostas e enfrentam uma ameaça que pode mudar o destino da sociedade.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 9,
+        "name": "A Série Divergente: Convergente",
+        "franchise": "Divergente",
+        "director": "Robert Schwentke",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2016,
+        "duration": 120,
+        "details": {
+            "synopsis": "Tris e seus aliados ultrapassam os limites de Chicago e descobrem uma nova realidade sobre seu mundo.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 10,
+        "name": "Homem de Ferro",
+        "franchise": "Marvel",
+        "director": "Jon Favreau",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2008,
+        "duration": 126,
+        "details": {
+            "synopsis": "Após ser capturado, o industrial Tony Stark constrói uma armadura avançada e decide usar sua tecnologia para combater ameaças.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 11,
+        "name": "O Incrível Hulk",
+        "franchise": "Marvel",
+        "director": "Louis Leterrier",
+        "genre": "Ação / Ficção científica",
+        "releaseYear": 2008,
+        "duration": 112,
+        "details": {
+            "synopsis": "Bruce Banner procura uma cura para sua transformação enquanto é perseguido por forças militares.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 12,
+        "name": "Homem de Ferro 2",
+        "franchise": "Marvel",
+        "director": "Jon Favreau",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2010,
+        "duration": 124,
+        "details": {
+            "synopsis": "Tony Stark enfrenta novos inimigos e as consequências de revelar ao mundo sua identidade como Homem de Ferro.",
+            "classification": "10 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 13,
+        "name": "Thor",
+        "franchise": "Marvel",
+        "director": "Kenneth Branagh",
+        "genre": "Ação / Fantasia / Aventura",
+        "releaseYear": 2011,
+        "duration": 115,
+        "details": {
+            "synopsis": "Banido de Asgard, Thor precisa provar seu valor na Terra enquanto uma ameaça cresce em seu reino.",
+            "classification": "10 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 14,
+        "name": "Capitão América: O Primeiro Vingador",
+        "franchise": "Marvel",
+        "director": "Joe Johnston",
+        "genre": "Ação / Aventura / Ficção científica",
+        "releaseYear": 2011,
+        "duration": 124,
+        "details": {
+            "synopsis": "Steve Rogers recebe um soro experimental e se torna um supersoldado durante a Segunda Guerra Mundial.",
+            "classification": "10 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 15,
+        "name": "Os Vingadores",
+        "franchise": "Marvel",
+        "director": "Joss Whedon",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2012,
+        "duration": 143,
+        "details": {
+            "synopsis": "Heróis de diferentes origens precisam trabalhar juntos para impedir uma invasão alienígena.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 16,
+        "name": "Homem de Ferro 3",
+        "franchise": "Marvel",
+        "director": "Shane Black",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2013,
+        "duration": 130,
+        "details": {
+            "synopsis": "Tony Stark enfrenta um inimigo perigoso enquanto lida com as consequências dos acontecimentos em Nova York.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 17,
+        "name": "Thor: O Mundo Sombrio",
+        "franchise": "Marvel",
+        "director": "Alan Taylor",
+        "genre": "Ação / Fantasia / Aventura",
+        "releaseYear": 2013,
+        "duration": 112,
+        "details": {
+            "synopsis": "Thor precisa impedir que uma antiga força mergulhe os Nove Reinos na escuridão.",
+            "classification": "10 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 18,
+        "name": "Capitão América: O Soldado Invernal",
+        "franchise": "Marvel",
+        "director": "Anthony e Joe Russo",
+        "genre": "Ação / Suspense / Ficção científica",
+        "releaseYear": 2014,
+        "duration": 136,
+        "details": {
+            "synopsis": "Steve Rogers questiona as instituições que protege ao descobrir uma conspiração dentro da S.H.I.E.L.D.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 19,
+        "name": "Guardiões da Galáxia",
+        "franchise": "Marvel",
+        "director": "James Gunn",
+        "genre": "Ação / Ficção científica / Comédia",
+        "releaseYear": 2014,
+        "duration": 121,
+        "details": {
+            "synopsis": "Um grupo improvável de aventureiros espaciais se une para proteger um artefato de grande poder.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 20,
+        "name": "Vingadores: Era de Ultron",
+        "franchise": "Marvel",
+        "director": "Joss Whedon",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2015,
+        "duration": 141,
+        "details": {
+            "synopsis": "Os Vingadores enfrentam Ultron, uma inteligência artificial que ameaça a humanidade.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 21,
+        "name": "Homem-Formiga",
+        "franchise": "Marvel",
+        "director": "Peyton Reed",
+        "genre": "Ação / Ficção científica / Comédia",
+        "releaseYear": 2015,
+        "duration": 117,
+        "details": {
+            "synopsis": "Scott Lang recebe a oportunidade de se tornar o Homem-Formiga e realizar um assalto decisivo.",
+            "classification": "10 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 22,
+        "name": "Capitão América: Guerra Civil",
+        "franchise": "Marvel",
+        "director": "Anthony e Joe Russo",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2016,
+        "duration": 147,
+        "details": {
+            "synopsis": "Uma divergência sobre o controle dos heróis divide os Vingadores em dois grupos.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 23,
+        "name": "Doutor Estranho",
+        "franchise": "Marvel",
+        "director": "Scott Derrickson",
+        "genre": "Ação / Fantasia / Aventura",
+        "releaseYear": 2016,
+        "duration": 115,
+        "details": {
+            "synopsis": "Um neurocirurgião busca uma forma de se recuperar e descobre as artes místicas.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 24,
+        "name": "Guardiões da Galáxia Vol. 2",
+        "franchise": "Marvel",
+        "director": "James Gunn",
+        "genre": "Ação / Ficção científica / Comédia",
+        "releaseYear": 2017,
+        "duration": 136,
+        "details": {
+            "synopsis": "Os Guardiões enfrentam novas ameaças enquanto Peter Quill descobre mais sobre sua origem.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 25,
+        "name": "Homem-Aranha: De Volta ao Lar",
+        "franchise": "Marvel",
+        "director": "Jon Watts",
+        "genre": "Ação / Aventura / Ficção científica",
+        "releaseYear": 2017,
+        "duration": 133,
+        "details": {
+            "synopsis": "Peter Parker tenta equilibrar a vida escolar com suas responsabilidades como herói.",
+            "classification": "10 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 26,
+        "name": "Thor: Ragnarok",
+        "franchise": "Marvel",
+        "director": "Taika Waititi",
+        "genre": "Ação / Fantasia / Comédia",
+        "releaseYear": 2017,
+        "duration": 130,
+        "details": {
+            "synopsis": "Thor precisa escapar de um planeta distante e impedir a destruição de Asgard.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 27,
+        "name": "Pantera Negra",
+        "franchise": "Marvel",
+        "director": "Ryan Coogler",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2018,
+        "duration": 134,
+        "details": {
+            "synopsis": "T'Challa retorna a Wakanda para assumir o trono e proteger o futuro de seu povo.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 28,
+        "name": "Vingadores: Guerra Infinita",
+        "franchise": "Marvel",
+        "director": "Anthony e Joe Russo",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2018,
+        "duration": 149,
+        "details": {
+            "synopsis": "Os heróis tentam impedir Thanos de reunir as Joias do Infinito.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 29,
+        "name": "Vingadores: Ultimato",
+        "franchise": "Marvel",
+        "director": "Anthony e Joe Russo",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2019,
+        "duration": 181,
+        "details": {
+            "synopsis": "Após uma derrota devastadora, os heróis restantes buscam uma maneira de reverter as consequências do estalo.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 30,
+        "name": "Maze Runner: Correr ou Morrer",
+        "franchise": "Maze Runner",
+        "director": "Wes Ball",
+        "genre": "Ficção científica / Ação / Mistério",
+        "releaseYear": 2014,
+        "duration": 113,
+        "details": {
+            "synopsis": "Thomas acorda em uma comunidade cercada por um labirinto gigantesco e tenta descobrir como escapar.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 31,
+        "name": "Maze Runner: Prova de Fogo",
+        "franchise": "Maze Runner",
+        "director": "Wes Ball",
+        "genre": "Ficção científica / Ação / Suspense",
+        "releaseYear": 2015,
+        "duration": 131,
+        "details": {
+            "synopsis": "Após escapar do labirinto, Thomas e seus amigos enfrentam um mundo devastado e novas ameaças.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 32,
+        "name": "Maze Runner: A Cura Mortal",
+        "franchise": "Maze Runner",
+        "director": "Wes Ball",
+        "genre": "Ficção científica / Ação / Aventura",
+        "releaseYear": 2018,
+        "duration": 143,
+        "details": {
+            "synopsis": "Thomas lidera uma missão para resgatar amigos e encontrar uma possível cura para uma doença devastadora.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 33,
+        "name": "O Diabo Veste Prada",
+        "franchise": "O Diabo Veste Prada",
+        "director": "David Frankel",
+        "genre": "Comédia / Drama",
+        "releaseYear": 2006,
+        "duration": 109,
+        "details": {
+            "synopsis": "Uma jovem jornalista começa a trabalhar para uma poderosa editora de moda e enfrenta as exigências do novo emprego.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 34,
+        "name": "Um Lugar Silencioso",
+        "franchise": "Um Lugar Silencioso",
+        "director": "John Krasinski",
+        "genre": "Terror / Suspense / Drama",
+        "releaseYear": 2018,
+        "duration": 90,
+        "details": {
+            "synopsis": "Uma família tenta sobreviver em um mundo onde criaturas perigosas caçam qualquer som.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 35,
+        "name": "Um Lugar Silencioso: Parte II",
+        "franchise": "Um Lugar Silencioso",
+        "director": "John Krasinski",
+        "genre": "Terror / Suspense / Ficção científica",
+        "releaseYear": 2020,
+        "duration": 97,
+        "details": {
+            "synopsis": "Após os acontecimentos do primeiro filme, a família precisa explorar o mundo silencioso e encontrar outros sobreviventes.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 36,
+        "name": "Um Lugar Silencioso: Dia Um",
+        "franchise": "Um Lugar Silencioso",
+        "director": "Michael Sarnoski",
+        "genre": "Terror / Suspense / Ficção científica",
+        "releaseYear": 2024,
+        "duration": 99,
+        "details": {
+            "synopsis": "Uma mulher tenta sobreviver ao início da invasão de criaturas que caçam pelo som em Nova York.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 37,
+        "name": "Batman Begins",
+        "franchise": "DC",
+        "director": "Christopher Nolan",
+        "genre": "Ação / Aventura / Drama",
+        "releaseYear": 2005,
+        "duration": 140,
+        "details": {
+            "synopsis": "Bruce Wayne retorna a Gotham e assume a identidade de Batman para combater o crime e a corrupção.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 38,
+        "name": "Batman: O Cavaleiro das Trevas",
+        "franchise": "DC",
+        "director": "Christopher Nolan",
+        "genre": "Ação / Suspense / Drama",
+        "releaseYear": 2008,
+        "duration": 152,
+        "details": {
+            "synopsis": "Batman enfrenta o Coringa, um criminoso que coloca Gotham em estado de caos.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 39,
+        "name": "Batman: O Cavaleiro das Trevas Ressurge",
+        "franchise": "DC",
+        "director": "Christopher Nolan",
+        "genre": "Ação / Aventura / Drama",
+        "releaseYear": 2012,
+        "duration": 165,
+        "details": {
+            "synopsis": "Anos após se afastar, Bruce Wayne precisa voltar a proteger Gotham de uma nova ameaça.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 40,
+        "name": "O Homem de Aço",
+        "franchise": "DC",
+        "director": "Zack Snyder",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2013,
+        "duration": 143,
+        "details": {
+            "synopsis": "Clark Kent descobre sua origem e precisa decidir como usar seus poderes para proteger a humanidade.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 41,
+        "name": "Batman vs Superman: A Origem da Justiça",
+        "franchise": "DC",
+        "director": "Zack Snyder",
+        "genre": "Ação / Ficção científica / Aventura",
+        "releaseYear": 2016,
+        "duration": 152,
+        "details": {
+            "synopsis": "Batman e Superman entram em conflito enquanto uma ameaça maior se aproxima.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 42,
+        "name": "Mulher-Maravilha",
+        "franchise": "DC",
+        "director": "Patty Jenkins",
+        "genre": "Ação / Fantasia / Aventura",
+        "releaseYear": 2017,
+        "duration": 141,
+        "details": {
+            "synopsis": "Diana deixa sua ilha para ajudar a humanidade durante a Primeira Guerra Mundial.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 43,
+        "name": "Aquaman",
+        "franchise": "DC",
+        "director": "James Wan",
+        "genre": "Ação / Fantasia / Aventura",
+        "releaseYear": 2018,
+        "duration": 143,
+        "details": {
+            "synopsis": "Arthur Curry descobre seu destino como herdeiro de Atlântida e enfrenta uma disputa pelo trono submarino.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 44,
+        "name": "Shazam!",
+        "franchise": "DC",
+        "director": "David F. Sandberg",
+        "genre": "Ação / Fantasia / Comédia",
+        "releaseYear": 2019,
+        "duration": 132,
+        "details": {
+            "synopsis": "Um adolescente recebe poderes mágicos e aprende o que significa ser um herói.",
+            "classification": "10 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 45,
+        "name": "The Batman",
+        "franchise": "DC",
+        "director": "Matt Reeves",
+        "genre": "Ação / Suspense / Drama",
+        "releaseYear": 2022,
+        "duration": 176,
+        "details": {
+            "synopsis": "Em seu segundo ano como vigilante, Batman investiga uma série de crimes que revela a corrupção de Gotham.",
+            "classification": "14 anos",
+            "language": "Português"
+        }
+    },
+    {
+        "id": 46,
+        "name": "Adão Negro",
+        "franchise": "DC",
+        "director": "Jaume Collet-Serra",
+        "genre": "Ação / Fantasia / Aventura",
+        "releaseYear": 2022,
+        "duration": 125,
+        "details": {
+            "synopsis": "Após milhares de anos preso, um antigo poderoso ser é libertado e confronta a ideia de justiça dos heróis modernos.",
+            "classification": "12 anos",
+            "language": "Português"
+        }
+    }
+]
